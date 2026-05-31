@@ -1,0 +1,6 @@
+{
+  "name": "Unified Digital Realtor AI",
+  "description": "City-scale market analysis, interactive map visualizations, lifestyle-aware home and office matchmaking, and AI-enabled property listing generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
